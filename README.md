@@ -23,7 +23,7 @@ Butuh KDE Plasma 6 (Wayland). Di Arch:
 
 ```bash
 sudo pacman -S python imagemagick kitty fish fastfetch cava inter-font papirus-icon-theme ttf-jetbrains-mono-nerd
-git clone https://github.com/USERNAME/dotfiles ~/Projects/dotfiles
+git clone https://github.com/muhamadmaulanarizki/dotfiles ~/Projects/dotfiles
 bash ~/Projects/dotfiles/install.sh ~/Pictures/wallpapers/gambar.jpg
 ```
 
