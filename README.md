@@ -2,6 +2,10 @@
 
 Satu wallpaper, satu perintah, seluruh desktop ikut berubah warna.
 
+![Demo perintah tema](screenshots/demo.gif)
+
+<sub>Perubahan desktop di atas direkam langsung dari Plasma 6. Kotak terminalnya ditambahkan saat menyunting video.</sub>
+
 ![Desktop](screenshots/desktop.jpg)
 
 ## Isinya
