@@ -1,0 +1,5 @@
+# Wallpaper tidak ikut di-upload (karya orang lain)
+wallpapers/*
+!wallpapers/README.md
+*.kcache
+__pycache__/

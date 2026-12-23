@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "org.kde.plasma.lagu",
+        "Name": "Lagu Sekarang",
+        "Description": "Judul lagu yang sedang diputar, muncul hanya saat ada musik",
+        "Icon": "media-playback-start",
+        "Authors": [{ "Name": "maulana" }],
+        "License": "GPL-2.0+",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
